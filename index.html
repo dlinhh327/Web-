@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang Web Tổng Hợp Kiến Thức HTML</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+        .block-box { background-color: #f0f0f0; padding: 10px; margin-bottom: 10px; border-left: 4px solid #007BFF; }
+        .inline-text { background-color: #e2f0d9; color: #385723; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+
+    <!-- 1. PHÂN BIỆT BLOCK LEVEL VÀ INLINE ELEMENT -->
+    <h2>1. Phân biệt Block-level và Inline Element</h2>
+    
+    <div class="block-box">
+        Đây là một thẻ <strong>&lt;div&gt;</strong> (Block-level element): Luôn bắt đầu trên một dòng mới và chiếm toàn bộ chiều rộng có sẵn.
+    </div>
+    
+    <p>
+        Đây là đoạn văn <strong>&lt;p&gt;</strong> (Block-level). Trong đoạn này có chứa các thẻ <span class="inline-text">&lt;span&gt;</span>, thẻ <b>b</b>, thẻ <u>u</u>, và thẻ <i>i</i> là các <strong>Inline element</strong> (chỉ chiếm không gian vừa đủ chứa nội dung, không xuống dòng).
+    </p>
+
+    <hr>
+
+    <!-- 2. HÌNH ẢNH VÀ ĐƯỜNG DẪN (Tương đối & Tuyệt đối) -->
+    <h2>2. Hình ảnh và Đường dẫn (Link)</h2>
+    <p>Ví dụ về thẻ liên kết <strong>&lt;a&gt;</strong> và đường dẫn:</p>
+    <ul>
+        <li>Đường dẫn tuyệt đối: <a href="https://www.google.com" target="_blank">Google (Tuyệt đối)</a></li>
+        <li>Đường dẫn tương đối: <a href="index.html">Trang chủ nội bộ (Tương đối)</a></li>
+    </ul>
+
+    <p>Ví dụ về hình ảnh <strong>&lt;img&gt;</strong>:</p>
+    <!-- Đường dẫn ảnh tương đối hoặc tuyệt đối -->
+    <img src="images/sample.jpg" alt="Ảnh minh họa tương đối" width="150" onerror="this.onerror=null; this.src='https://via.placeholder.com/150';">
+    <p><em>(Ảnh trên dùng đường dẫn tương đối, nếu không tìm thấy sẽ hiển thị ảnh placeholder thay thế).</em></p>
+
+    <hr>
+
+    <!-- 3. BẢNG (TABLE) CÓ COLSPAN VÀ ROWSPAN -->
+    <h2>3. Bảng biểu (Table)</h2>
+    <table>
+        <tr>
+            <th>STT</th>
+            <th>Họ và Tên</th>
+            <th colspan="2">Thông tin chi tiết (Colspan)</th>
+        </tr>
+        <tr>
+            <td rowspan="2">1</td>
+            <td rowspan="2">Nguyễn Văn A</td>
+            <td>Khoa: Công nghệ thông tin</td>
+            <td>Lớp: CNTT1</td>
+        </tr>
+        <tr>
+            <td colspan="2">Đã hoàn thành học phần Lập trình Web</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- 4. FORM VÀ METHOD (GET / POST) -->
+    <h2>4. Biểu mẫu (Form)</h2>
+    <form action="/submit-data" method="POST">
+        <label for="username">Tên đăng nhập:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="major">Chuyên ngành:</label><br>
+        <select id="major" name="major">
+            <option value="cntt">Công nghệ thông tin</option>
+            <option value="attt">An toàn thông tin</option>
+            <option value="ktpm">Kỹ thuật phần mềm</option>
+        </select><br><br>
+
+        <button type="submit">Gửi dữ liệu (POST)</button>
+    </form>
+
+</body>
+</html>
